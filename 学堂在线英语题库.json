@@ -1,0 +1,1685 @@
+[
+  {
+    "question": "What shall we take into consideration for more effective communication?",
+    "options": [
+      "A.My identity.",
+      "B.My purpose.",
+      "C.My audience.",
+      "D.My medium"
+    ],
+    "correct_answers": [
+      "A.My identity.",
+      "B.My purpose.",
+      "C.My audience.",
+      "D.My medium"
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "What questions shall we ask when preparing for an oral presentation?",
+    "options": [
+      "A.What identity do I have as a speaker?",
+      "B.What do I want to achieve with this talk?",
+      "C.Who will be my audience?",
+      "D.What visual aids can I use?"
+    ],
+    "correct_answers": [
+      "A.What identity do I have as a speaker?",
+      "B.What do I want to achieve with this talk?",
+      "C.Who will be my audience?",
+      "D.What visual aids can I use?"
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which are the typical features of a formal style?",
+    "options": [
+      "A.Slangs.",
+      "B.Jargon.",
+      "C.Phrasal verbs.",
+      "D.Non-personal pronouns."
+    ],
+    "correct_answers": [
+      "B.Jargon.",
+      "D.Non-personal pronouns."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which are the typical features of a formal style?",
+    "options": [
+      "A.Personal opinions.",
+      "B.Objective facts.",
+      "C.Specific details.",
+      "D.High information density."
+    ],
+    "correct_answers": [
+      "B.Objective facts.",
+      "C.Specific details.",
+      "D.High information density."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which are the typical features of an informal style?",
+    "options": [
+      "A.Contractions like \"can't\".",
+      "B.Heavy use of nouns.",
+      "C.Complex sentence structures.",
+      "D.Personal opinions."
+    ],
+    "correct_answers": [
+      "A.Contractions like \"can't\".",
+      "D.Personal opinions."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which are the typical features of an informal style?",
+    "options": [
+      "A.Short sentences.",
+      "B.“Things” as subject.",
+      "C.Passive voice.",
+      "D.Direct questions."
+    ],
+    "correct_answers": [
+      "A.Short sentences.",
+      "D.Direct questions."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which usually shows the most informal style of language?",
+    "options": [
+      "A.A chat between friends.",
+      "B.A talk show.",
+      "C.An ad for a restaurant.",
+      "D.A State of the Union address"
+    ],
+    "correct_answers": [
+      "A.A chat between friends."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which usually shows the most formal style of language?",
+    "options": [
+      "A.A college course report.",
+      "B.A student email to a professor.",
+      "C.A job application cover letter.",
+      "D.Messages on a social media app."
+    ],
+    "correct_answers": [
+      "A.A college course report."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which sentence has the most formal style?",
+    "options": [
+      "A.Don’t send anything off until you’re told to do so.",
+      "B.Please await instructions before dispatching items.",
+      "C.Please wait for instructions before sending items off.",
+      "D.Wait! When they tell you, you send them off."
+    ],
+    "correct_answers": [
+      "B.Please await instructions before dispatching items."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which sentence has the most formal style?",
+    "options": [
+      "A.The Ninth Symphony is Beethoven’s crowning masterpiece.",
+      "B.The Ninth Symphony is Beethoven’s best work.",
+      "C.Beethoven's Ninth Symphony is his best, I think.",
+      "D.Beethoven's Ninth Symphony is definitly many people's favorite."
+    ],
+    "correct_answers": [
+      "A.The Ninth Symphony is Beethoven’s crowning masterpiece."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which sentence has the most formal style?",
+    "options": [
+      "A.Essential measures should be undertaken at the earliest opportunity.",
+      "B.We should undertake any necessary measures at the earliest opportunity.",
+      "C.We should do our best at the earliest opportunity.",
+      "D.You should do whatever you have to as soon as you can."
+    ],
+    "correct_answers": [
+      "A.Essential measures should be undertaken at the earliest opportunity."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which sentence has the most formal style?",
+    "options": [
+      "A.Can I ask a question?",
+      "B.Hey, I have a question.",
+      "C.I'm wondering if I can ask a question.",
+      "D.There is a question I would like to raise."
+    ],
+    "correct_answers": [
+      "D.There is a question I would like to raise."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which sentence has the most formal style?",
+    "options": [
+      "A.Some math problems are given to the test takers.",
+      "B.I gave the test subjects some math problems to solve.",
+      "C.Test subjects are given a sheet of paper containing a series of 20  matrices",
+      "D.Test subjects are given a task sheet with a series of 20  matrices"
+    ],
+    "correct_answers": [
+      "D.Test subjects are given a task sheet with a series of 20  matrices"
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Where are the sentences most possibly from: \"Hey, a party tonight. Wanna go?\"",
+    "options": [
+      "A.A research article.",
+      "B.A newspaper report.",
+      "C.A speech at a college graduation ceremony.",
+      "D.A chat between friends."
+    ],
+    "correct_answers": [
+      "D.A chat between friends."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Where are the sentences most possibly from: \"Now a group of researchers in Minnesota is going that same route with lab-grown hearts. Yes, it may sound kind of like science fiction, but organs grown in a lab could eventually replace today's transplants.\"",
+    "options": [
+      "A.A research article.",
+      "B.A newspaper report.",
+      "C.A report on TV.",
+      "D.A chat between friends."
+    ],
+    "correct_answers": [
+      "C.A report on TV."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Where is the sentence most possibly from: \"We should undertake any necessary measures at the earliest opportunity in case of the possible negative effects.\"",
+    "options": [
+      "A.A research article.",
+      "B.A newspaper report.",
+      "C.A report on TV.",
+      "D.A chat between friends."
+    ],
+    "correct_answers": [
+      "B.A newspaper report."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Where is this sentence most possibly from: \"Plans to collect similar corpora from more children based on a transportable recording system are underway.\"",
+    "options": [
+      "A.A research article.",
+      "B.A newspaper report.",
+      "C.A report on TV.",
+      "D.A chat between friends."
+    ],
+    "correct_answers": [
+      "A.A research article."
+    ],
+    "unit": "Unit1"
+  },
+  {
+    "question": "Which is the correct understanding of the \"appropriateness\" in self-introduction?",
+    "options": [
+      "A.We need to be suitable or proper in the circumstances.",
+      "B.We need to present the right information in the right language style.",
+      "C.We need to be honest and sincere when introducing ourselves.",
+      "D.We need to take self-introduction seriously and follow a more formal style."
+    ],
+    "correct_answers": [
+      "A.We need to be suitable or proper in the circumstances.",
+      "B.We need to present the right information in the right language style."
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "An application letter to a professor usually takes a ______ style.",
+    "options": [
+      "A.very informal",
+      "B.semi-informal",
+      "C.semi-formal",
+      "D.very formal"
+    ],
+    "correct_answers": [
+      "C.semi-formal"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "Your email to a professor is expected to be ______.",
+    "options": [
+      "A.specific",
+      "B.respectful",
+      "C.relevant",
+      "D.personal"
+    ],
+    "correct_answers": [
+      "A.specific",
+      "B.respectful",
+      "C.relevant"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "Which of the following describes a good networking email to a professor for a PhD application?",
+    "options": [
+      "A.It relates your work to the professor’s work.",
+      "B.It lists out all the courses you have studied.",
+      "C.It shows your determination to return to China after the program.",
+      "D.It includes a touch of flattery."
+    ],
+    "correct_answers": [
+      "A.It relates your work to the professor’s work.",
+      "D.It includes a touch of flattery."
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "In your email exchange with a professor, you can mention his/her publications with an effort to _______.",
+    "options": [
+      "A.raise an interesting question about it",
+      "B.suggest some extensions of it",
+      "C.mention some applications of it",
+      "D.relate it directly to your work"
+    ],
+    "correct_answers": [
+      "A.raise an interesting question about it",
+      "B.suggest some extensions of it",
+      "C.mention some applications of it",
+      "D.relate it directly to your work"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "A personal bio for formal professional communication is usually written from the ______ point of view.",
+    "options": [
+      "A.first-person",
+      "B.second-person",
+      "C.third-person",
+      "D.inanimate"
+    ],
+    "correct_answers": [
+      "C.third-person"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "A formal personal bio usually starts with a ______.",
+    "options": [
+      "A.full name",
+      "B.given name",
+      "C.family name",
+      "D.middle name"
+    ],
+    "correct_answers": [
+      "A.full name"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "Which of the following are usually included in a personal bio for academic purposes?",
+    "options": [
+      "A.Title",
+      "B.Affiliation",
+      "C.Hometown",
+      "D.Current work"
+    ],
+    "correct_answers": [
+      "A.Title",
+      "B.Affiliation",
+      "D.Current work"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "Which of the following is the officially suggested spelling for the Chinese name 钱学森, according to The Chinese Phonetic Alphabet Spelling Rules for Chinese Names?",
+    "options": [
+      "A.Qianxuesen",
+      "B.Qian Xue Sen",
+      "C.Xue-sen Qian",
+      "D.QIAN Xuesen"
+    ],
+    "correct_answers": [
+      "D.QIAN Xuesen"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "Which is a commonly accepted spelling of the Chinese name 郭永怀?",
+    "options": [
+      "A.Guoyonghuai",
+      "B.Guo YongHuai",
+      "C.Guo Yong Huai",
+      "D.Guo Yonghuai"
+    ],
+    "correct_answers": [
+      "D.Guo Yonghuai"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "Which are commonly accepted spellings of the Chinese name 邓稼先?",
+    "options": [
+      "A.Deng, Jiaxian",
+      "B.DENG Jiaxian",
+      "C.Jiaxian, Deng",
+      "D.JIAXIAN Deng"
+    ],
+    "correct_answers": [
+      "A.Deng, Jiaxian",
+      "B.DENG Jiaxian"
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "Which are commonly accepted descriptions of one's education?",
+    "options": [
+      "A.He graduated from UESTC with a bachelor's degree.",
+      "B.He graduated from UESTC with a Bachelor's degree.",
+      "C.He graduated from UESTC with a Bachelor degree.",
+      "D.He graduated from UESTC with a bachelor's of science degree.",
+      "E.He graduated from UESTC with a Bachelor's of Science.",
+      "F.He graduated from UESTC with a Bachelor of Science."
+    ],
+    "correct_answers": [
+      "A.He graduated from UESTC with a bachelor's degree.",
+      "F.He graduated from UESTC with a Bachelor of Science."
+    ],
+    "unit": "Unit2"
+  },
+  {
+    "question": "What is a definition?",
+    "options": [
+      "A.It's an explanation of the term's meaning.",
+      "B.It's the display of the term's nature.",
+      "C.It's the clarification of the term's advantages.",
+      "D.It's the description of the term's distinctive feature."
+    ],
+    "correct_answers": [
+      "A.It's an explanation of the term's meaning.",
+      "B.It's the display of the term's nature.",
+      "D.It's the description of the term's distinctive feature."
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "Why do we define?",
+    "options": [
+      "A.To introduce a new concept.",
+      "B.To stress the nature of the term defined.",
+      "C.To emphasize some features of the term.",
+      "D.To exclude ambiguity."
+    ],
+    "correct_answers": [
+      "A.To introduce a new concept.",
+      "B.To stress the nature of the term defined.",
+      "C.To emphasize some features of the term.",
+      "D.To exclude ambiguity."
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "What are the must-included elements of a standard definition?",
+    "options": [
+      "A.A term to be defined.",
+      "B.A link verb that connects the term and its definition.",
+      "C.A category word that shows the nature of the term.",
+      "D.A feature description distinguishing the term from other terms in the same category."
+    ],
+    "correct_answers": [
+      "A.A term to be defined.",
+      "C.A category word that shows the nature of the term.",
+      "D.A feature description distinguishing the term from other terms in the same category."
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "Which is the category word in this definition: \"A bar code reader is an input device to read the information of bar codes.\"",
+    "options": [
+      "A.reader",
+      "B.device",
+      "C.information",
+      "D.codes"
+    ],
+    "correct_answers": [
+      "B.device"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "Which is the category word in this definition: \"Engineering is the application of science and math to solve problems.\"",
+    "options": [
+      "A.Engineering.",
+      "B.Application.",
+      "C.Science.",
+      "D.Problems."
+    ],
+    "correct_answers": [
+      "B.Application."
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "Which is the appropriate category word for this definition: \"Algorithm is a set of ______ a computer follows in calculations or other problem-solving operations.\"",
+    "options": [
+      "A.apps",
+      "B.processes",
+      "C.rules",
+      "D.simulations"
+    ],
+    "correct_answers": [
+      "C.rules"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "What is the most possible term defined by this definition: \"______ is an evolving term that describes a large volume of structured, semi-structured and unstructured data that has the potential to be mined for information and used in machine learning projects and other advanced analytics applications.\"",
+    "options": [
+      "A.Big Data",
+      "B.Cloud Computing",
+      "C.Data Mining",
+      "D.Machine Learning"
+    ],
+    "correct_answers": [
+      "A.Big Data"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "Which is an appropriate feature description for this definition: \"A saw is a cutting tool which ______.\"",
+    "options": [
+      "A.farmers often use to chop firewoods.",
+      "B.chefs often use to split big fish.",
+      "C.is a hardened piece of metal with a sharp point on one end.",
+      "D.is a long, thin blade with a series of teeth on one side."
+    ],
+    "correct_answers": [
+      "D.is a long, thin blade with a series of teeth on one side."
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "This sentence contains a variety of standard definition: \"The majority of corporate profits, or earnings after all the operating expenses have been deducted, are subject to tax by the government.\"",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "This sentence contains a variety of standard definition: \"Preventive measures include wearing masks, keeping personal hygiene, and social distancing.\"",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "This sentence contains a variety of standard definition: \"The White House, the official residence and principal workplace of the President of the United States, is located at 1600 Pennsylvania Avenue NW in Washington, D.C.\"",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "This sentence contains a variety of standard definition: \"Machine-learning technology powers many aspects of modern society: from web searches to content filtering on social net-works to recommendations on e-commerce websites.\"",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "This sentence contains a variety of standard definition: \"Conventional machine-learning techniques were limited in their ability to process natural data in their raw form.\"",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "This sentence contains a variety of standard definition: \"These adjustable parameters, often called weights, are real numbers that can be seen as knobs' that define the input-output function of the machine.\"",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "This sentence contains a variety of standard definition: \"SGD refers to stochastic gradient descent.\"",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "What technique is used in this extended definition: \"I was born with a rare visual condition called achromatopsia, which is total color blindness, so I've never seen color, and I don't know what color looks like. To me, the sky is always gray, flowers are always gray, and television is still in black and white.\"",
+    "options": [
+      "A.Comparison.",
+      "B.Example.",
+      "C.Classification",
+      "D.Details."
+    ],
+    "correct_answers": [
+      "B.Example."
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "What technique is used in this extended definition: \"A Motherboard is the main circuit board that serves as a platform to connect all the parts of a computer. It serves as the “nervous system” of a computer, and connects all computer parts to each other, so that electrical signals are conducted through it.\"",
+    "options": [
+      "A.Comparison.",
+      "B.Example.",
+      "C.Classification",
+      "D.Details."
+    ],
+    "correct_answers": [
+      "A.Comparison."
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "What technique is used in this extended definition: \"ConvNet is a type of deep, feedforward network designed to process data that come in the form of multiple arrays. There are four key ideas behind ConvNets that take advantage of the properties of natural signals: local connections, shared weights, pooling and the use of many layers.\"",
+    "options": [
+      "A.Comparison.",
+      "B.Example.",
+      "C.Classification",
+      "D.Details."
+    ],
+    "correct_answers": [
+      "C.Classification"
+    ],
+    "unit": "Unit3"
+  },
+  {
+    "question": "A description of a device is usually accompanied by an illustration.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "In the specification part of a device description, we need to explain how the device works.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "When we describe a device, we need to explain how it is structured.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "When we describe a device, we need to describe every components in detail.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "Which expressions can be used to mention the components of a device?",
+    "options": [
+      "A.be composed of",
+      "B.be consisted of",
+      "C.be constructed of",
+      "D.be constituted of"
+    ],
+    "correct_answers": [
+      "A.be composed of",
+      "C.be constructed of",
+      "D.be constituted of"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "Which expressions can be used to describe the shape of a device component?",
+    "options": [
+      "A.spiral",
+      "B.linear",
+      "C.rectangular",
+      "D.cubic"
+    ],
+    "correct_answers": [
+      "A.spiral",
+      "B.linear",
+      "C.rectangular",
+      "D.cubic"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "Which expressions can be used to describe the texture of a device component?",
+    "options": [
+      "A.fine",
+      "B.crude",
+      "C.elastic",
+      "D.concave"
+    ],
+    "correct_answers": [
+      "A.fine",
+      "B.crude",
+      "C.elastic"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "Which expressions can be used to describe the material of a device component?",
+    "options": [
+      "A.rubber",
+      "B.metal",
+      "C.cord",
+      "D.plastic"
+    ],
+    "correct_answers": [
+      "A.rubber",
+      "B.metal",
+      "D.plastic"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "When describing a device, what information could be included?",
+    "options": [
+      "A.its shape",
+      "B.its components",
+      "C.its material",
+      "D.its texture"
+    ],
+    "correct_answers": [
+      "A.its shape",
+      "B.its components",
+      "C.its material",
+      "D.its texture"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "Which questions are usually answered when describing a device in technical writing?",
+    "options": [
+      "A.How does it evolve?",
+      "B.How does it function?",
+      "C.How is it available?",
+      "D.How is it evaluated?"
+    ],
+    "correct_answers": [
+      "A.How does it evolve?",
+      "B.How does it function?",
+      "D.How is it evaluated?"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "Which questions are usually answered when we describe a system?",
+    "options": [
+      "A.What are the components?",
+      "B.What are the features of each part?",
+      "C.How can it be improved?",
+      "D.How can it be installed?"
+    ],
+    "correct_answers": [
+      "A.What are the components?",
+      "B.What are the features of each part?"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "When we describe the structure of a device, we usually talk about the ______.",
+    "options": [
+      "A.differences between the components",
+      "B.connections between the components",
+      "C.features of a component",
+      "D.method of replacing a component"
+    ],
+    "correct_answers": [
+      "B.connections between the components",
+      "C.features of a component"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "The “physical features” of a device refers to ______.",
+    "options": [
+      "A.its patent",
+      "B.its weight",
+      "C.its material",
+      "D.its texture"
+    ],
+    "correct_answers": [
+      "B.its weight",
+      "C.its material",
+      "D.its texture"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "A technical manual usually contains a detailed textual description of a device.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "Specifications are preferred over detailed textual descriptions in technical writing.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "A research paper usually uses illustrations to show the structure of a device or a system.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "A research paper usually uses words to show the function of a device or a system.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit4"
+  },
+  {
+    "question": "This is most probably a/an ______: Automatic audio processing algorithms are used to robustly detect speech in the audio and split speech into short, easy to transcribe segments. Sequences of speech segments are loaded into a specially designed transcription interface that enables a human transcriber to simply listen and type, obviating the need for manually finding and segmenting speech or explicitly controlling audio playback. As a result, playback stays synchronized to the transcriber’s speed of transcription.",
+    "options": [
+      "A.narration of a specific method adopted",
+      "B.general description of a study method",
+      "C.instruction on a research method"
+    ],
+    "correct_answers": [
+      "B.general description of a study method"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably a/an ______: We can use automatic audio processing algorithms to robustly detect speech in the audio, and then split speech into short, easy to transcribe segments. We load sequences of speech segments into a specially designed transcription interface. On the interface a human transcriber doesn’t need to find and segment speech manually, or explicitly control audio playback. The transcriber only needs to listen and type. Playback stays synchronized to the transcriber’s speed of transcription.",
+    "options": [
+      "A.narration of a specific method adopted",
+      "B.general description of a study method",
+      "C.instruction on a research method"
+    ],
+    "correct_answers": [
+      "B.general description of a study method"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably a/an ______: Use automatic audio processing algorithms to detect speech in the audio and split speech into short, easy to transcribe segments. Then load sequences speech segments into a specially designed transcription interface. Listen to the speech segments and type out the scripts. The interface automatically synchronizes the audio and the transcriber’s speed of transcription.",
+    "options": [
+      "A.narration of a specific method adopted",
+      "B.general description of a study method",
+      "C.instruction on a research method"
+    ],
+    "correct_answers": [
+      "C.instruction on a research method"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably a/an ______: Automatic audio processing algorithms were used to robustly detect speech in the audio and split speech into short, easy to transcribe segments. Sequences of speech segments were loaded into a specially designed transcription interface that synchronizes playback with a transcriber’s speed of transcription, so that a human transcriber simply listens and types, obviating the need for manually finding and segmenting speech or explicitly controlling audio playback.",
+    "options": [
+      "A.narration of a specific method adopted",
+      "B.general description of a study method",
+      "C.instruction on a research method"
+    ],
+    "correct_answers": [
+      "A.narration of a specific method adopted"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably a/an ______: How does BlitzScribe work? It uses automatic audio processing algorithms to robustly detect speech in the audio, and split speech into short, easy to transcribe segments. Then these segments are loaded into a specially designed transcription interface. This interface can synchronize playback automatically with a transcriber’s speed of transcription. A human transcriber simply needs to listen and type. He doesn’t need to find a speech himself, or cut the speech, or control the audio playback.",
+    "options": [
+      "A.narration of a specific method adopted",
+      "B.general description of a study method",
+      "C.instruction on a research method"
+    ],
+    "correct_answers": [
+      "B.general description of a study method"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably a/an ______: We first detected speech in the audio with automatic audio processing algorithms, and split speech into short, easy to transcribe segments. Then sequences of speech segments were loaded into a specially designed transcription interface which synchronizes audio playback with a transcriber’s speed of transcription automatically. Five transcribers listened and transcribed the speech segments.",
+    "options": [
+      "A.narration of a specific method adopted",
+      "B.general description of a study method",
+      "C.instruction on a research method"
+    ],
+    "correct_answers": [
+      "A.narration of a specific method adopted"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably from a ______: Automatic audio processing algorithms are used to robustly detect speech in the audio and split speech into short, easy to transcribe segments. Sequences of speech segments are loaded into a specially designed transcription interface that enables a human transcriber to simply listen and type, obviating the need for manually finding and segmenting speech or explicitly controlling audio playback. As a result, playback stays synchronized to the transcriber’s speed of transcription.",
+    "options": [
+      "A.experiment report",
+      "B.user manual",
+      "C.college lecture",
+      "D.course book"
+    ],
+    "correct_answers": [
+      "D.course book"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably from a ______: We can use automatic audio processing algorithms to robustly detect speech in the audio, and then split speech into short, easy to transcribe segments. We load sequences of speech segments into a specially designed transcription interface. On the interface a human transcriber doesn’t need to find and segment speech manually, or explicitly control audio playback. The transcriber only needs to listen and type. Playback stays synchronized to the transcriber’s speed of transcription.",
+    "options": [
+      "A.experiment report",
+      "B.user manual",
+      "C.college lecture",
+      "D.course book"
+    ],
+    "correct_answers": [
+      "C.college lecture"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably from a ______: Use automatic audio processing algorithms to detect speech in the audio and split speech into short, easy to transcribe segments. Then load sequences speech segments into a specially designed transcription interface. Listen to the speech segments and type out the scripts. The interface automatically synchronizes the audio and the transcriber’s speed of transcription.",
+    "options": [
+      "A.experiment report",
+      "B.user manual",
+      "C.college lecture",
+      "D.course book"
+    ],
+    "correct_answers": [
+      "B.user manual"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably from a ______: Automatic audio processing algorithms were used to robustly detect speech in the audio and split speech into short, easy to transcribe segments. Sequences of speech segments were loaded into a specially designed transcription interface that synchronizes playback with a transcriber’s speed of transcription, so that a human transcriber simply listens and types, obviating the need for manually finding and segmenting speech or explicitly controlling audio playback.",
+    "options": [
+      "A.experiment report",
+      "B.user manual",
+      "C.college lecture",
+      "D.course book"
+    ],
+    "correct_answers": [
+      "A.experiment report"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably from a ______: How does BlitzScribe work? It uses automatic audio processing algorithms to robustly detect speech in the audio, and split speech into short, easy to transcribe segments. Then these segments are loaded into a specially designed transcription interface. This interface can synchronize playback automatically with a transcriber’s speed of transcription. A human transcriber simply needs to listen and type. He doesn’t need to find a speech himself, or cut the speech, or control the audio playback.",
+    "options": [
+      "A.experiment report",
+      "B.user manual",
+      "C.college lecture",
+      "D.course book"
+    ],
+    "correct_answers": [
+      "C.college lecture"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "This is most probably from a ______: We first detected speech in the audio with automatic audio processing algorithms, and split speech into short, easy to transcribe segments. Then sequences of speech segments were loaded into a specially designed transcription interface which synchronizes audio playback with a transcriber’s speed of transcription automatically. Five transcribers listened and transcribed the speech segments.",
+    "options": [
+      "A.experiment report",
+      "B.user manual",
+      "C.college lecture",
+      "D.course book"
+    ],
+    "correct_answers": [
+      "A.experiment report"
+    ],
+    "unit": "Unit5"
+  },
+  {
+    "question": "When we cite data from a study, we only need to give out the specific data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "When we cite data from a study, we need to give out the source or the location, so that the audience would know where to get more detail for that data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "When we cite data from a study, we need to give out a detailed description of a whole set of data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "When we cite data from a study, we need to present the original table or figure together with a textual description.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "When we cite data from a study, we usually interpret the meaning of the data instead of just giving out the data itself.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "The word “data” only refers to information in the form of numbers.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "The word “data” refers to all the information existing in the world.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "The word “data” refers to the information collected for a specific purpose.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "The word “data” refers to information in an electronic form that can be stored and used by a computer.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "In the textual data report with visual displays, we need to specify the location of the mentioned data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "In the textual data report, we shall describe a trend shown instead of giving out the original data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "In our report, we shall focus more on findings instead of results.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "In our report, we shall present all we have found from our analysis of data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "In our report, we shall explain why a highlighted data is worth noticing.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "We can cite data from other studies when we comment on our data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "We can explain the reasons for a finding when we report data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "We can mention the implications of a finding when we report data.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "We usually use past tense when we report a direct observation.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "We usually use present tense when we offer our analysis.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "We can use either present tense or past tense when we talk about our findings.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim:  The measure might be more sensitive to changes in health after specialist treatment.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim:  In spite of its limitations, the study might appear to have a number of important strengths to some degree.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim:  The results indicate that there is a link between smoking and lung cancer.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim:  The results prove that there is a link between smoking and lung cancer.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: The results show that smoking is the cause of lung cancer.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim:  The results show that lung cancer is caused by smoking.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: The results show that smoking contributes to lung cancer.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: The latest series of studies question the value of including consumer expectations in the assessment of service quality.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: The finding suggests that some physical exercise might be able to prevent depression to some degree.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: Studies have found that quantum entanglement may play a role in some types of magnetoreception with certain molecules, but more work is needed to explore this phenomenon.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "正确"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: The result proves that the increase in human activities caused environmental degradation in the area.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: The results in Figure 4 validate the second conclusion that certain bacteria reduce arsenic levels in groundwater.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: Table 3 shows that alcohol leads to brain damage in teenagers.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: Recycling is the best solution to the waste disposal problem, as our study finds.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "This is an appropriate “confidently uncertain” claim: It could be concluded that some evidence seems to suggest that at least certain villagers might not have traded their pottery with others outside the community.",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "correct_answers": [
+      "错误"
+    ],
+    "unit": "Unit6"
+  },
+  {
+    "question": "Why do we cite?",
+    "options": [
+      "A.To acknowledge the work of others.",
+      "B.To put the issue concerned in a context.",
+      "C.To provide credibility to our claims.",
+      "D.To avoid plagiarism.",
+      "E.To help the audiece to further pursue the topic."
+    ],
+    "correct_answers": [
+      "A.To acknowledge the work of others.",
+      "B.To put the issue concerned in a context.",
+      "C.To provide credibility to our claims.",
+      "D.To avoid plagiarism.",
+      "E.To help the audiece to further pursue the topic."
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "Which of the following statements need to be cited?",
+    "options": [
+      "A.Common knowledge.",
+      "B.One or two exact words from an artical.",
+      "C.Only one sentence from a book.",
+      "D.A specific experimental method.",
+      "E.An idea from a book explained in your own words.",
+      "F.Data collected by yourself.",
+      "G.A conclusion you draw based on facts provided by other authors.",
+      "H.A diagram from another article you have published."
+    ],
+    "correct_answers": [
+      "B.One or two exact words from an artical.",
+      "C.Only one sentence from a book.",
+      "D.A specific experimental method.",
+      "E.An idea from a book explained in your own words.",
+      "H.A diagram from another article you have published."
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "What questions do we usually ask when deciding on a credible source to cite?",
+    "options": [
+      "A.Who is the author?",
+      "B.Where is it published?",
+      "C.How can it be accessed?",
+      "D.When is it published?"
+    ],
+    "correct_answers": [
+      "A.Who is the author?",
+      "B.Where is it published?",
+      "D.When is it published?"
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "Which is usually regarded as a credible source to cite in the field of science and technology?",
+    "options": [
+      "A.Wikipedia.",
+      "B.www.baidu.com",
+      "C.Official website of National Natural Science Foundation of China",
+      "D.A Weibo post on a new finding in the application of Deep Learning."
+    ],
+    "correct_answers": [
+      "C.Official website of National Natural Science Foundation of China"
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "What are the features of a credible journal?",
+    "options": [
+      "A.It is peer-reviewed.",
+      "B.It is open access.",
+      "C.It has an online version.",
+      "D.It has a high impact factor."
+    ],
+    "correct_answers": [
+      "A.It is peer-reviewed.",
+      "D.It has a high impact factor."
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "When is it acceptable to use material from the Internet without citation?",
+    "options": [
+      "A.When your own words are used to express the same idea.",
+      "B.When only a few words from the original webpage are copied.",
+      "C.When the used material is widely accepted as common knowledge",
+      "D.When only images are used.",
+      "E.When the same material appears on many different websites without citation."
+    ],
+    "correct_answers": [
+      "C.When the used material is widely accepted as common knowledge"
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "Which of the following statements need to be cited?",
+    "options": [
+      "A.Italy is a European country.",
+      "B.The Spanish GDP grew by 3.2% in 2015.",
+      "C.The People's Republic of China was founded in 1949.",
+      "D.Renewable energy technologies have deployed rapidly in Germany largely as a result of the country's energy policies."
+    ],
+    "correct_answers": [
+      "B.The Spanish GDP grew by 3.2% in 2015.",
+      "D.Renewable energy technologies have deployed rapidly in Germany largely as a result of the country's energy policies."
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "Which of the following statements need to be cited?",
+    "options": [
+      "A.Social media apps like WeChat allow people to communicate easily.",
+      "B.Wechat, a mobile application which provides instant messaging, was founded by the Tencent Group in 2011.",
+      "C.Studies show that social media apps likeWeChat could improve students’ vocabulary acquisition in foreign language.",
+      "D.WeChat has become the largest app in the world because it has combined various features of different apps in addition to the wallet service."
+    ],
+    "correct_answers": [
+      "C.Studies show that social media apps likeWeChat could improve students’ vocabulary acquisition in foreign language.",
+      "D.WeChat has become the largest app in the world because it has combined various features of different apps in addition to the wallet service."
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "Which of the following statements need to be cited?",
+    "options": [
+      "A.Drunk driving is the act of driving under the influence of alcohol.",
+      "B.Drunk driving refers to operating a motor vehicle while one's blood alcohol content is above  8/100ths  of one percent by weight of alcohol to the weight of blood test.",
+      "C.Drunk driving is a major cause of fatal car accidents.",
+      "D.Drunk driving contributes to 58% of auto fatalities every year."
+    ],
+    "correct_answers": [
+      "B.Drunk driving refers to operating a motor vehicle while one's blood alcohol content is above  8/100ths  of one percent by weight of alcohol to the weight of blood test.",
+      "D.Drunk driving contributes to 58% of auto fatalities every year."
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "Which of the following statements need to be cited?",
+    "options": [
+      "A.Artificial intelligence is the simulation of human intelligence processes by machines, especially computer systems.",
+      "B.There are four primary AI types: reactive, limited memory, theory of mind, and self-aware.",
+      "C.Stephen Hawking warned that artificial intelligence might spell the end of the human race.",
+      "D.Artificial intelligence has impacted many aspect of people's lives."
+    ],
+    "correct_answers": [
+      "A.Artificial intelligence is the simulation of human intelligence processes by machines, especially computer systems.",
+      "B.There are four primary AI types: reactive, limited memory, theory of mind, and self-aware.",
+      "C.Stephen Hawking warned that artificial intelligence might spell the end of the human race."
+    ],
+    "unit": "Unit7"
+  },
+  {
+    "question": "Which are considered plagiarism, according to IEEE?",
+    "options": [
+      "A.Uncredited verbatim copying.",
+      "B.Uncredited paraphrasing.",
+      "C.Credited verbatim copying without clear delineation.",
+      "D.Credited paraphrasing without the original words."
+    ],
+    "correct_answers": [
+      "A.Uncredited verbatim copying.",
+      "B.Uncredited paraphrasing.",
+      "C.Credited verbatim copying without clear delineation."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "Which statement is true about plagiarism?",
+    "options": [
+      "A.Tranditional Chinese culture encourages plagiarism.",
+      "B.Traditional Chinese culture has its own system of citation.",
+      "C.Accidental plagiarism is unavoidable in the academia.",
+      "D.Intentional plagiarism might result in sever consequences."
+    ],
+    "correct_answers": [
+      "B.Traditional Chinese culture has its own system of citation.",
+      "D.Intentional plagiarism might result in sever consequences."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "Which might result if one is labled a plagiarist?",
+    "options": [
+      "A.A ruined professional career.",
+      "B.Ethical issues..",
+      "C.Possible legal consequences.",
+      "D.Criticism from the public."
+    ],
+    "correct_answers": [
+      "A.A ruined professional career.",
+      "B.Ethical issues..",
+      "C.Possible legal consequences.",
+      "D.Criticism from the public."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "How can we avoid plagiarism?",
+    "options": [
+      "A.Use plagiarism checkers regularly while writing.",
+      "B.Raise the awareness of plagiarism.",
+      "C.Improve summarizing and paraphrasing skills.",
+      "D.Copy and paste in a smarter way."
+    ],
+    "correct_answers": [
+      "B.Raise the awareness of plagiarism.",
+      "C.Improve summarizing and paraphrasing skills."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "What are the features of a good paraphrase?",
+    "options": [
+      "A.No new facts is added.",
+      "B.No message is distorted.",
+      "C.Comments are embedded.",
+      "D.All main ideas and important details are kept."
+    ],
+    "correct_answers": [
+      "A.No new facts is added.",
+      "B.No message is distorted.",
+      "D.All main ideas and important details are kept."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "What are the language features of a summary?",
+    "options": [
+      "A.Different expressions to express the same meaning.",
+      "B.Discipline-specific terms to illustrate the message.",
+      "C.Concise language to cover the major points.",
+      "D.Accurate expressions to show the main idea."
+    ],
+    "correct_answers": [
+      "A.Different expressions to express the same meaning.",
+      "C.Concise language to cover the major points.",
+      "D.Accurate expressions to show the main idea."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "How can paraphrased language differ from the original?",
+    "options": [
+      "A.Using idioms.",
+      "B.Using synonyms.",
+      "C.Changing word class.",
+      "D.Changing word order."
+    ],
+    "correct_answers": [
+      "B.Using synonyms.",
+      "C.Changing word class.",
+      "D.Changing word order."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "Which is a legitimate paraphrase of this sentence: \"Hackers have used patched software vulnerabilities to attack systems of local governments, who are often slow to update their systems.\"",
+    "options": [
+      "A.Local government systems were hacked because they don't install the patches in a timely manner and leave the vulnerabilities for hackers.",
+      "B.Hackers attacked the local governent because the governments are not aware of the vulnerabilities of their computer systems.",
+      "C.Local governments usually don’t' update their computer systems regularly, so that the hackers could attack them via the patches.",
+      "D.Hackers took advantage of the patched software vulnerabilities and attacked the local governments."
+    ],
+    "correct_answers": [
+      "A.Local government systems were hacked because they don't install the patches in a timely manner and leave the vulnerabilities for hackers."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "Which is a legitimate paraphrase of this sentence: \"Conventional machine-learning techniques were limited in their ability to process natural data in their raw form.\"",
+    "options": [
+      "A.Machine-learning aims at natural data processing.",
+      "B.Traditional machine-learning algorisms cannot process natural data.",
+      "C.Machine-learning has increased its capability in natural data processing.",
+      "D.Traditional machine-learning algorisms may need to transform the raw data before processing."
+    ],
+    "correct_answers": [
+      "D.Traditional machine-learning algorisms may need to transform the raw data before processing."
+    ],
+    "unit": "Unit8"
+  },
+  {
+    "question": "Which are commonly accepted citations of the following information: There is nothing inhuman about an intelligent machine; it is indeed an expression of those superb intellectual capabilities that only human beings, of all the creatures on our planet, now possess. \n\nFrom p.292, Sagan, C. (1979). Broca's brain: reflections on the romance of science. First edition. New York: Random House.",
+    "options": [
+      "A.We don’t need to take artificial intelligence as inhuman, because it is indeed an expression of those superb intellectual capabilities that only human beings now possess (Sagan, 1979).",
+      "B.We don't need to regard artificial intelligence as \"inhuman\", as Sagan claims, because \"an intelligent machine\" is \"an expression\" of human intelligence (Sagan 1979:292).",
+      "C.Sagan (1979) argues that artificial intelligence should not be considered inhuman because it is based on the unique human intelligence.",
+      "D.As Sagan pointed out, intelligent machines should be regarded as “inhuman” (Sagan, 1979:292)"
+    ],
+    "correct_answers": [
+      "B.We don't need to regard artificial intelligence as \"inhuman\", as Sagan claims, because \"an intelligent machine\" is \"an expression\" of human intelligence (Sagan 1979:292).",
+      "C.Sagan (1979) argues that artificial intelligence should not be considered inhuman because it is based on the unique human intelligence.",
+      "D.As Sagan pointed out, intelligent machines should be regarded as “inhuman” (Sagan, 1979:292)"
+    ],
+    "unit": "Unit8"
+  }
+]
